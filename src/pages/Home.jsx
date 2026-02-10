@@ -8,7 +8,7 @@ export const Home = () => {
 
   const fetchProducts = async () => {
     try {
-      const response = await api.get('/produtos')
+      const response = await api.get('/api/produtos')
       const data = response.data.data
 
       console.log('Produtos carregados:', data);
